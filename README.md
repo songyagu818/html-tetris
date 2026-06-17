@@ -6,7 +6,7 @@
 
 访问 GitHub Pages 即可在线游玩：
 
-> https://syg00.github.io/html-tetris
+> https://songyagu818.github.io/html-tetris
 
 （若尚未启用 Pages，可双击 `index.html` 在本地运行。）
 
@@ -34,7 +34,7 @@
 ## 本地运行
 
 ```bash
-git clone https://github.com/syg00/html-tetris.git
+git clone https://github.com/songyagu818/html-tetris.git
 cd html-tetris
 # 直接双击 index.html 或在浏览器中打开
 ```
