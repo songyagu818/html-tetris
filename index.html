@@ -446,11 +446,10 @@
         ghostY++;
       }
       if (ghostY !== currentPiece.y) {
-        ctx = boardCtx;
         for (const [dx, dy] of shape) {
           const x = (currentPiece.x + dx) * BLOCK_SIZE;
           const y = (ghostY + dy) * BLOCK_SIZE;
-          drawBlock(ctx, x, y, BLOCK_SIZE, COLORS.ghost);
+          drawBlock(boardCtx, x, y, BLOCK_SIZE, COLORS.ghost);
         }
       }
     }
